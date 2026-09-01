@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="pixlplus"
+version="1.0.50-mc1.21.1-neoforge"
+displayName="PixlPlus"
+authors="Kyusama"
+description='''PixlPlus bag port for Pixelmon 9.3.16 on NeoForge 1.21.1.'''
+
+[[dependencies.pixlplus]]
+    modId="neoforge"
+    mandatory=true
+    versionRange="[21.1.200,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pixlplus]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.21.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pixlplus]]
+    modId="pixelmon"
+    mandatory=true
+    versionRange="[9.3.16,)"
+    ordering="AFTER"
+    side="BOTH"
+
