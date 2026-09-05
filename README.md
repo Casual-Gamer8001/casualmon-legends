@@ -12,8 +12,9 @@ Import the `.mrpack` with **Prism Launcher** (Add Instance -> Import) or the **M
 casualmon-relay.centralus.azurecontainer.io:25565
 ```
 
-## Current build
+## Current build (v1.1.0)
 - Minecraft 1.21.1
 - NeoForge 21.1.200
 - Pixelmon 9.3.16
-- PixlPlus 1.0.49
+- PixlPlus 1.0.50
+- Open Parties and Claims 0.29.3 (land claims)
